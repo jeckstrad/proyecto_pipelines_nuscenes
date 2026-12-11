@@ -1,3 +1,9 @@
+# Hecho por
+Axel Esaú Ramírez Calderón 333353
+Evelyn Jazmín Aguilar Salinas 333395
+Johann Estrada Carranza 295708
+
+
 # Servidor distribuido de pipelines de entrenamiento (nuScenes)
 
 Coordinador gRPC con cola persistente en SQLite, nodos Docker que piden trabajo desde una o varias computadoras, una base de datos central servida por gRPC y un dashboard en tiempo real, para entrenar regresión lineal, MLP y CNN sobre nuScenes mini en CPU.
